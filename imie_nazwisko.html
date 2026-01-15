@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #103792;
+            --card-bg: #1e293b;
+            --primary: #38bdf8;
+            --secondary: #a855f7;
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            background-image: url('Latające_Suzuki_na_rondzie.gif');
+            background-repeat: no-repeat;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: bold; font-size: 1.2rem; color: var(--primary); }
+
+        /* SEKCJA POWITANIE */
+        .hero {
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .avatar-placeholder {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            margin: 0 auto 30px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 10px; }
+        .subtitle { color: var(--primary); font-size: 1.2rem; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; }
+        .bio { max-width: 600px; margin: 0 auto; color: var(--text-muted); }
+
+        /* SEKCJA KART (GRID) */
+        .my-interests { padding: 60px 0; }
+        .section-header { margin-bottom: 40px; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 4px solid var(--primary);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover { transform: translateY(-5px); border-left-color: var(--secondary); }
+        .card h3 { margin-bottom: 10px; color: var(--text-main); }
+        .card p { font-size: 0.9rem; color: var(--text-muted); }
+
+        /* STOPKA */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Responsywność */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Portfolio: Jakub Kołodziejczyk</div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="avatar-placeholder">
+                Kolsowi
+            </div>
+
+            <div class="subtitle">Future Pilot, linguist, high school student</div>
+            <h1>Howdy, jestem <span style="color: var(--secondary)">Kuba!</span></h1>
+            
+            <p class="bio">
+                Znajomi mówią mi Rudy, w internecie posługuję się nickami <span style="color: var(--secondary)">Kolsowi/Kolsowiasty/K1rg1z</span>. Obecnie jestem  uczniem 4 klasy technikum, świeżo po praktykach.
+            </p>
+        </div>
+    </section>
+
+    <section class="my-interests">
+        <div class="container">
+            <div class="section-header">
+                <h2>Co ja wogóle robie?</h2>
+                <p style="color: var(--text-muted)">Co lubie, co potrafię?</p>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Hobby numero uno!</h3>
+                    <p>Generalnie mimo kierunku na którym jestem, moją pasją wcale nie jest informatyka. Od dziecka pasjonuje się w samolotach jak i całej awiacji. Filmy zdjęcia czy inne posty na internecie nigdy nie umkną mojej uwadze! Poza wszystkim śledzę cały świat piłki nożej, w każdej większej lidze mam swój ulubiony zespół (nie licząc bundesligi). Fascynuje się nowymi transferami, oraz rozważam karierę menedżera piłkarskiego. Wieczorami lubię sobie zasiąść do gierki, co jakiś czas streamuje (zazwyczaj dla siebie).</p>
+                </div>
+
+                <div class="card">
+                    <h3>Ulubiony Język</h3>
+                    <p>Prawdopodobnie spodziewalibyście się innej odpowiedzi, aczkolwiek moim ulubionym językiem wcale nie jest język programowania. Uwielbiam uczyć się nowych języków, umiem mówić w 4 różnych językach z czego 3 płynnie, w których skład wchodzą: język polski, język angielski, język włoski i język japoński. Z czego ten wymieniony jako trzeci wyróżnia się szczególnie w moim sercu!</p>
+                </div>
+
+                <div class="card">
+                    <h3>Cel na przyszłość?</h3>
+                    <p>Najpierw musimy dokładnie przeanalizować pojęcie cel. W sferze czysto ludzkiej każdego dnia kieruję się cytatem "Live the best goddamn life you can!". Obejmując strefę uczuciową? Chciałbym w przyszłości stworzyć ciepły dom dla swojej rodziny. A mówiąc o strefie prywatnej? Chcę spełnić wszelkie marzenia, które wpadną mi do głowy - chcę żyć chwilą wedle carpe diem. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Projekt strony wykonany przez: <strong>Kolsowi</strong></p>
+        </div>
+    </footer>
+
+</body>
+</html>
